@@ -62,6 +62,10 @@ Statewide, **70,390** inspected structures are recorded as destroyed (`DAMAGE ==
 | 9 | Plumas | 1,314 |
 | 10 | Siskiyou | 1,070 |
 
+The top ten counties account for 61,211 destroyed structures; the remaining 9,161 are spread
+across the 39 other counties that recorded at least one destroyed structure. (18 destroyed records
+lack a county entry and appear in no county ranking; 61,211 + 9,161 + 18 = 70,390.)
+
 **Top 10 counties by total assessed improved value of destroyed structures**
 (assessed value on county rolls — *not* rebuild or replacement cost):
 
