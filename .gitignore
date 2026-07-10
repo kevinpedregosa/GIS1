@@ -1,0 +1,7 @@
+# large source data — see README for how to obtain it
+data/
+
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
